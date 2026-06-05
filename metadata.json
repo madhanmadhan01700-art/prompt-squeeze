@@ -1,0 +1,6 @@
+{
+  "name": "PromptSqueeze",
+  "description": "Smart AI Prompt Compressor: Squeeze long articles, transcripts, guidelines, and logs by up to 90% while keeping every rule and parameter intact for ChatGPT, Claude, and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
